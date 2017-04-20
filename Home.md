@@ -5,6 +5,19 @@ FileBaser is a simple and minimal DBEngine build to work on OS files. I strongly
 Now that everything about me is explained, let's start.
 
 ## Table of Contents
-* [Querying](#Querying)
+* [Querying](#querying)
 
 ## Querying
+As you already now, I can be powerful querying data, so, let's start.
+```javascript
+    let collection = db.getCollection('users');
+
+    let users = collection.find({
+        limit: 10,
+        offset: 20,
+        where: {
+            name: {'like': 'mike'},
+            active: {'eq': true}
+        }
+    });
+```
