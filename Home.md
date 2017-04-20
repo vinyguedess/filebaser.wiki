@@ -5,6 +5,6 @@ FileBaser is a simple and minimal DBEngine build to work on OS files. I strongly
 Now that everything about me is explained, let's start.
 
 ## Table of Contents
-* [Querying](www.github.com/vinyguedess/filebaser#Querying)
+* [Querying](#Querying)
 
 ## Querying
